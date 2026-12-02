@@ -1,0 +1,7 @@
+{
+  "name": "Fall Protection System",
+  "description": "A professional medical-tech application for fall detection, SOS alerts, and safety monitoring.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}

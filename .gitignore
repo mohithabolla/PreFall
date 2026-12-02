@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+
+# Build files
+build/
+dist/
+coverage/
+
+# Environment secrets
+.env*
+!.env.example
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Project-generated files
+structure.txt
